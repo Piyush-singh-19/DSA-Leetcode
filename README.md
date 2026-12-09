@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0070-climbing-stairs) |
+| [0292-nim-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0292-nim-game) |
 | [0412-fizz-buzz](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0412-fizz-buzz) |
 | [0728-self-dividing-numbers](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0728-self-dividing-numbers) |
 | [1025-divisor-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/1025-divisor-game) |
@@ -224,13 +225,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/1025-divisor-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
