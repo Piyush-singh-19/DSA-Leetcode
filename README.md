@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0066-plus-one) |
 | [0119-pascals-triangle-ii](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0485-max-consecutive-ones](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0485-max-consecutive-ones) |
 | [1051-height-checker](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/1051-height-checker) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
