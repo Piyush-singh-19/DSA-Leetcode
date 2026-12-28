@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0342-power-of-four) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0231-power-of-two](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0342-power-of-four) |
 ## Dynamic Programming
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Piyush-singh-19/DSA-Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Two Pointers
